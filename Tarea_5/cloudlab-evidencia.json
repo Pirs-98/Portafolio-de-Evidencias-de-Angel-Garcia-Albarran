@@ -1,0 +1,81 @@
+{
+  "vm": [
+    {
+      "name": "web-server",
+      "os": "Ubuntu 24.04",
+      "cpu": "1",
+      "ram": "1",
+      "disk": "20",
+      "ssh": "restricted",
+      "id": "mxdtrmpgcox9ks",
+      "web": false,
+      "status": "En ejecución"
+    }
+  ],
+  "apps": [
+    {
+      "name": "app-soporte",
+      "runtime": "Node.js",
+      "version": "1.0.0",
+      "https": true,
+      "id": "mxdtspjr80g398",
+      "status": "Disponible"
+    }
+  ],
+  "users": [
+    {
+      "name": "Angel Garcia",
+      "email": "alumno@example.com",
+      "license": "Business Basic",
+      "mfa": true,
+      "id": "mxdtuhd8h7hzzi"
+    }
+  ],
+  "answers": {
+    "0": "Cliente",
+    "1": "Proveedor",
+    "2": "Cliente",
+    "3": "Proveedor",
+    "4": "Cliente",
+    "5": "Proveedor"
+  },
+  "tickets": {
+    "0": true,
+    "1": true,
+    "2": true
+  },
+  "logs": [
+    {
+      "time": "7/12/2026, 4:14:15 p.m.",
+      "msg": "Ticket resuelto: Cuenta sin protección"
+    },
+    {
+      "time": "7/12/2026, 4:14:13 p.m.",
+      "msg": "Ticket resuelto: Aplicación sin desplegar"
+    },
+    {
+      "time": "7/12/2026, 4:14:10 p.m.",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "7/12/2026, 4:13:38 p.m.",
+      "msg": "Usuario creado: Angel Garcia"
+    },
+    {
+      "time": "7/12/2026, 4:12:21 p.m.",
+      "msg": "app-https · app-soporte"
+    },
+    {
+      "time": "7/12/2026, 4:12:20 p.m.",
+      "msg": "app-https · app-soporte"
+    },
+    {
+      "time": "7/12/2026, 4:12:15 p.m.",
+      "msg": "Despliegue simulado: app-soporte"
+    },
+    {
+      "time": "7/12/2026, 4:11:25 p.m.",
+      "msg": "Instancia creada: web-server"
+    }
+  ]
+}
